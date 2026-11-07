@@ -1,6 +1,6 @@
 # mcpsweep.com
 
-Marketing / landing site for [**mcpsweep**](https://github.com/krishnareddypadala/mcpsweep) —
+Marketing / landing site for [**mcpsweep**](https://github.com/krishnareddypadala/mcpsweep) -
 the open-source, dependency-free, local-only security scanner for MCP servers.
 
 This repo is **just the website**. The scanner's source, issues, and releases live in the
@@ -8,9 +8,9 @@ This repo is **just the website**. The scanner's source, issues, and releases li
 
 ## Structure
 
-- `index.html` — the entire single-page site (self-contained; no build step)
-- `CNAME` — custom domain (`mcpsweep.com`)
-- `.nojekyll` — serve files as-is, no Jekyll processing
+- `index.html` - the entire single-page site (self-contained; no build step)
+- `CNAME` - custom domain (`mcpsweep.com`)
+- `.nojekyll` - serve files as-is, no Jekyll processing
 
 ## Hosting
 
@@ -19,4 +19,4 @@ the change is live within a minute.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

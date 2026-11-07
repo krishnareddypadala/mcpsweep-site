@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>mcpsweep — the open-source security scanner for MCP servers</title>
+<title>mcpsweep - the open-source security scanner for MCP servers</title>
 <meta name="description" content="mcpsweep is a dependency-free, read-only, local-only discovery and vulnerability scanner for Model Context Protocol (MCP) servers. nmap for MCP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,10 +103,10 @@
   <span class="tag">nmap for MCP servers</span>
   <h1>Find the <span class="grad">vulnerable MCP servers</span><br>on your network.</h1>
   <p class="lede">mcpsweep is an open-source discovery &amp; vulnerability scanner for Model Context
-    Protocol servers. Point it at a host or subnet; it fingerprints every endpoint — legacy
-    <code>initialize</code> and the modern <code>server/discover</code> — enumerates tools, and
+    Protocol servers. Point it at a host or subnet; it fingerprints every endpoint - legacy
+    <code>initialize</code> and the modern <code>server/discover</code> - enumerates tools, and
     flags poisoning, transport flaws, auth gaps, and known-vulnerable versions.
-    <b>Zero dependencies. Read-only. 100% local — no cloud, no LLM.</b></p>
+    <b>Zero dependencies. Read-only. 100% local - no cloud, no LLM.</b></p>
   <div class="cta">
     <a class="btn" href="#start">Get started</a>
     <a class="btn ghost" href="https://github.com/krishnareddypadala/mcpsweep">Star on GitHub</a>
@@ -136,7 +136,7 @@
   <p class="sub">Every check is read-only by default and runs entirely on your machine.</p>
   <div class="grid">
     <div class="card"><h3><span class="ic">01</span>Network discovery</h3>
-      <p>Sweep hosts, subnets and port ranges for live MCP endpoints — including the
+      <p>Sweep hosts, subnets and port ranges for live MCP endpoints - including the
       <b>shadow servers</b> nobody registered.</p></div>
     <div class="card"><h3><span class="ic">▶</span>Modern + legacy protocol</h3>
       <p>Fingerprints both the <code>initialize</code> handshake and the stateless
@@ -144,18 +144,18 @@
       <code>initialize</code> are still found.</p></div>
     <div class="card"><h3><span class="ic">⇄</span>Transport probes</h3>
       <p>DNS-rebinding, wildcard/credentialed CORS, LAN exposure (NeighborJack), and
-      sibling-endpoint auth gaps — live checks a source scanner can't do.</p></div>
+      sibling-endpoint auth gaps - live checks a source scanner can't do.</p></div>
     <div class="card"><h3><span class="ic">☠</span>Tool poisoning</h3>
       <p>Full-schema poisoning (param names, enums, annotations), ANSI / zero-width /
       Unicode TAG-block concealment, and tool shadowing across servers.</p></div>
     <div class="card"><h3><span class="ic">⟳</span>Rug-pull detection</h3>
       <p>Signatures every tool; <code>diff</code> flags a definition that silently changed since
-      your baseline — the MCPoison pattern.</p></div>
+      your baseline - the MCPoison pattern.</p></div>
     <div class="card"><h3><span class="ic">🔑</span>Auth &amp; OAuth</h3>
       <p>No-auth detection, OAuth 2.1 metadata validation (RFC 9728/8414), SSRF/scheme/scope
-      hygiene — and it refuses to fetch an internal target itself.</p></div>
+      hygiene - and it refuses to fetch an internal target itself.</p></div>
     <div class="card"><h3><span class="ic">#</span>Known-vulnerable versions</h3>
-      <p>Matches <code>serverInfo</code> against a <b>bundled, offline</b> advisory database — no
+      <p>Matches <code>serverInfo</code> against a <b>bundled, offline</b> advisory database - no
       OSV/NVD calls, ever.</p></div>
     <div class="card"><h3><span class="ic">⌁</span>Deep sink analysis</h3>
       <p>Classifies parameters as command-injection, SQLi, path-traversal or SSRF sinks, and
@@ -203,11 +203,11 @@
   <table>
     <thead><tr><th>Capability</th><th>mcpsweep</th><th>cloud scanners</th><th>source scanners</th></tr></thead>
     <tbody>
-      <tr><td>Network discovery of live + shadow servers</td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td></tr>
-      <tr><td>Zero runtime dependencies</td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td></tr>
-      <tr><td>100% local — no cloud, no LLM</td><td><span class="yes">✓</span></td><td><span class="no">uploads metadata</span></td><td class="mono">varies</td></tr>
-      <tr><td>Live transport probes (DNS-rebind, CORS)</td><td><span class="yes">✓</span></td><td class="mono">partial</td><td><span class="no">—</span></td></tr>
-      <tr><td>Modern <code>server/discover</code> (2026-07-28)</td><td><span class="yes">✓</span></td><td class="mono">varies</td><td><span class="no">—</span></td></tr>
+      <tr><td>Network discovery of live + shadow servers</td><td><span class="yes">✓</span></td><td><span class="no">-</span></td><td><span class="no">-</span></td></tr>
+      <tr><td>Zero runtime dependencies</td><td><span class="yes">✓</span></td><td><span class="no">-</span></td><td><span class="no">-</span></td></tr>
+      <tr><td>100% local - no cloud, no LLM</td><td><span class="yes">✓</span></td><td><span class="no">uploads metadata</span></td><td class="mono">varies</td></tr>
+      <tr><td>Live transport probes (DNS-rebind, CORS)</td><td><span class="yes">✓</span></td><td class="mono">partial</td><td><span class="no">-</span></td></tr>
+      <tr><td>Modern <code>server/discover</code> (2026-07-28)</td><td><span class="yes">✓</span></td><td class="mono">varies</td><td><span class="no">-</span></td></tr>
       <tr><td>Read-only by default</td><td><span class="yes">✓</span></td><td class="mono">varies</td><td><span class="yes">✓</span></td></tr>
       <tr><td>SARIF → CI code-scanning</td><td><span class="yes">✓</span></td><td class="mono">varies</td><td class="mono">varies</td></tr>
     </tbody>
@@ -227,7 +227,7 @@
     <div class="step"><b>route via Burp</b><br><code>mcpsweep … --proxy http://127.0.0.1:8080</code></div>
   </div>
   <div class="note" style="margin-top:24px">
-    <b>Test it against a real target.</b> The repo ships <a href="https://github.com/krishnareddypadala/mcpsweep/tree/main/vulnlab">vulnlab</a> — a
+    <b>Test it against a real target.</b> The repo ships <a href="https://github.com/krishnareddypadala/mcpsweep/tree/main/vulnlab">vulnlab</a> - a
     deliberately-vulnerable MCP server with one endpoint per vulnerability class, so you can see
     every detection fire. <code>python -m vulnlab</code>, then scan <code>127.0.0.1:9100</code>.
   </div>
