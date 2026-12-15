@@ -74,7 +74,7 @@
   .steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
   .step{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
   .step b{font-family:var(--mono);color:var(--accent)}
-  .owasp{display:grid;gap:10px;grid-template-columns:repeat(auto-ffill,minmax(230px,1fr))}
+  .owasp{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
   .o{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
     border-radius:10px;padding:11px 13px;font-size:13px}
   .o .id{font-family:var(--mono);color:var(--accent);font-weight:600;flex:none}
@@ -177,7 +177,7 @@
 <section id="coverage"><div class="wrap">
   <h2>OWASP MCP Top 10 coverage</h2>
   <p class="sub">Mapped check-by-check to the OWASP MCP Top 10 and real CVEs. Full table in
-    <a href="https://github.com/krishnareddypadala/mcpsweep/blob/main/docs/CVE-COVERAGE.md">CVE-COVERAGE.md</a>.</p>
+    <a href="https://github.com/krishnareddypadala/mcpsweep/blob/master/docs/CVE-COVERAGE.md">CVE-COVERAGE.md</a>.</p>
   <div class="owasp">
     <div class="o"><span class="id">01</span><span>Token mismanagement &amp; secret exposure</span></div>
     <div class="o"><span class="id">02</span><span>Privilege escalation via scope creep</span></div>
@@ -216,7 +216,7 @@
 
 <section id="start"><div class="wrap">
   <h2>Quickstart</h2>
-  <p class="sub">Python 3.8+. Nothing else.</p>
+  <p class="sub">Python 3.9+. Nothing else.</p>
   <div class="kbd">pip install mcpsweep <button class="copy" data-c="pip install mcpsweep">copy</button></div>
   <div class="steps" style="margin-top:22px">
     <div class="step"><b>scan a host</b><br><code>mcpsweep 10.10.0.31 --ports 8090</code></div>
@@ -227,7 +227,7 @@
     <div class="step"><b>route via Burp</b><br><code>mcpsweep … --proxy http://127.0.0.1:8080</code></div>
   </div>
   <div class="note" style="margin-top:24px">
-    <b>Test it against a real target.</b> The repo ships <a href="https://github.com/krishnareddypadala/mcpsweep/tree/main/vulnlab">vulnlab</a> - a
+    <b>Test it against a real target.</b> The repo ships <a href="https://github.com/krishnareddypadala/mcpsweep/tree/master/vulnlab">vulnlab</a> - a
     deliberately-vulnerable MCP server with one endpoint per vulnerability class, so you can see
     every detection fire. <code>python -m vulnlab</code>, then scan <code>127.0.0.1:9100</code>.
   </div>
@@ -240,7 +240,7 @@
   <span class="brand">mcp<b>sweep</b></span>
   <span class="spacer"></span>
   <a href="https://github.com/krishnareddypadala/mcpsweep">GitHub</a>
-  <a href="https://github.com/krishnareddypadala/mcpsweep/blob/main/docs/CVE-COVERAGE.md">Coverage</a>
+  <a href="https://github.com/krishnareddypadala/mcpsweep/blob/master/docs/CVE-COVERAGE.md">Coverage</a>
   <a href="https://pypi.org/project/mcpsweep/">PyPI</a>
   <span class="c-mut">· MIT licensed · stdlib only</span>
 </div></footer>
